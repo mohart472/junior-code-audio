@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="lang.js"></script>
+  <title>Text formatting | junior code</title>
+  <link rel="stylesheet" href="junior.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <a href="junior.html" class="logo">
+      <span class="logo-icon">&lt;/&gt;</span>
+      junior code
+    </a>
+    <span class="spacer"></span>
+    <a href="course-html.html" class="login">Back to course</a>
+  </header>
+
+  <main class="lesson-page" data-lesson="html-lesson-4">
+    <span class="tag">HTML basics &middot; Lesson 4 of <span data-lessons="html">15</span></span>
+    <h1>Text formatting</h1>
+    <div class="lesson-meta">20 min</div>
+
+    <div class="lesson-body">
+      <p>HTML has special tags that change how text looks or what it means. They help you show which words are
+        important, which are highlighted, and which are only side notes.</p>
+      <h2>Important text</h2>
+      <p>Use <code>&lt;strong&gt;</code> for text that is important. Browsers usually show it in bold.</p>
+      <pre><code>&lt;p&gt;This is &lt;strong&gt;very important&lt;/strong&gt; text.&lt;/p&gt;</code></pre>
+      <p>There is also <code>&lt;b&gt;</code>. It makes text bold too, but it does not say the text is important. Use it
+        only when you want bold text and nothing more.</p>
+      <h2>Emphasized text</h2>
+      <p>Use <code>&lt;em&gt;</code> to stress a word, like when you say it louder in a sentence. Browsers usually show
+        it in italics.</p>
+      <pre><code>&lt;p&gt;I &lt;em&gt;really&lt;/em&gt; like learning HTML.&lt;/p&gt;</code></pre>
+      <p>The <code>&lt;i&gt;</code> tag is also italic, and it is used for things like technical terms or words from
+        another language.</p>
+      <h2>Highlighted text</h2>
+      <p>Use <code>&lt;mark&gt;</code> to highlight something that matters, like a search result.</p>
+      <pre><code>&lt;p&gt;Remember to &lt;mark&gt;save your work&lt;/mark&gt;.&lt;/p&gt;</code></pre>
+      <h2>Smaller text</h2>
+      <p>Use <code>&lt;small&gt;</code> for side notes and fine print.</p>
+      <pre><code>&lt;p&gt;&lt;small&gt;Terms and conditions apply.&lt;/small&gt;&lt;/p&gt;</code></pre>
+      <h2>Deleted and inserted text</h2>
+      <p>Use <code>&lt;del&gt;</code> for text that was removed, and <code>&lt;ins&gt;</code> for text that was added.
+        Browsers usually draw a line through deleted text and an underline under inserted text.</p>
+      <pre><code>&lt;p&gt;Price: &lt;del&gt;$20&lt;/del&gt; &lt;ins&gt;$15&lt;/ins&gt;&lt;/p&gt;</code></pre>
+      <h2>Small text above and below the line</h2>
+      <p>Use <code>&lt;sub&gt;</code> to write text below the line, like in chemical formulas, and
+        <code>&lt;sup&gt;</code> to write text above the line, like in powers.</p>
+      <pre><code>&lt;p&gt;Water is H&lt;sub&gt;2&lt;/sub&gt;O and 3&lt;sup&gt;2&lt;/sup&gt; = 9.&lt;/p&gt;</code></pre>
+      <h2>Line breaks</h2>
+      <p>Use <code>&lt;br&gt;</code> to start a new line inside a paragraph. It has no closing tag.</p>
+      <pre><code>&lt;p&gt;First line&lt;br&gt;Second line&lt;/p&gt;</code></pre>
+      <h2>Choose tags by meaning</h2>
+      <p>Pick a tag because of what the text means, not just how it looks. For example, <code>&lt;strong&gt;</code> and
+        <code>&lt;em&gt;</code> tell browsers and screen readers that the text matters. If you only want to change how
+        something looks, use CSS later on.</p>
+      <h2>Quick recap</h2>
+      <ul>
+        <li><code>&lt;strong&gt;</code> and <code>&lt;em&gt;</code> show important and emphasized text.</li>
+        <li><code>&lt;mark&gt;</code>, <code>&lt;small&gt;</code>, <code>&lt;del&gt;</code> and <code>&lt;ins&gt;</code>
+          highlight, shrink, remove and add text.</li>
+        <li><code>&lt;sub&gt;</code> and <code>&lt;sup&gt;</code> write text below and above the line.</li>
+        <li><code>&lt;br&gt;</code> starts a new line.</li>
+      </ul>
+
+      <div class="callout">
+        <h2>Try it yourself</h2>
+        <p>The editor opens with an example of each tag from this lesson. Press Run, then change the words and write
+          your own sentence using <code>&lt;strong&gt;</code>, <code>&lt;em&gt;</code> and <code>&lt;mark&gt;</code>.
+        </p>
+        <a href="ide.html?lang=html&amp;start=formatting" class="cta">Open the code editor</a>
+      </div>
+
+      <section class="challenge-box" id="challenge" data-challenge="html-4">
+        <span class="tag">Challenge</span>
+        <span class="challenge-done">&#10003; Completed</span>
+        <span class="challenge-worth">Worth <span data-points="html-4">10</span> points</span>
+        <h2>Format the text</h2>
+        <p>Use formatting tags to complete every item in the list below.</p>
+        <ul class="challenge-reqs">
+          <li>The word "Important" is inside a strong tag</li>
+          <li>The word "laptop" is inside an em tag</li>
+          <li>The time "10:00" is highlighted with a mark tag</li>
+          <li>The 2 in H2O is written with a sub tag</li>
+        </ul>
+        <details>
+          <summary>Need a hint?</summary>
+          <p>Wrap only the word or number you want to format. For example, wrap just the word Important with the strong
+            tag, and keep the colon outside it.</p>
+        </details>
+        <a href="ide.html?lang=html&amp;challenge=html-4" class="cta">Start the challenge</a>
+      </section>
+    </div>
+
+    <nav class="lesson-nav" aria-label="Lesson navigation">
+      <a href="html-lesson-3.html" class="lesson-btn">&larr; Previous lesson</a>
+      <a href="html-lesson-5.html" class="lesson-btn">Next: Images &rarr;</a>
+    </nav>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="progress.js"></script>
+
+</body>
+
+</html>

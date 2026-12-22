@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="lang.js"></script>
+  <title>Page structure | junior code</title>
+  <link rel="stylesheet" href="junior.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="junior.html" class="logo">
+      <span class="logo-icon">&lt;/&gt;</span>
+      junior code
+    </a>
+    <span class="spacer"></span>
+    <a href="course-html.html" class="login">Back to course</a>
+  </header>
+
+  <main class="lesson-page" data-lesson="html-lesson-2">
+    <span class="tag">HTML basics &middot; Lesson 2 of <span data-lessons="html">15</span></span>
+    <h1>Page structure</h1>
+    <div class="lesson-meta">20 min</div>
+
+    <div class="lesson-body">
+      <p>Every HTML page is built on the same skeleton. Once you learn it, you can use it for every page you create.</p>
+      <h2>The skeleton</h2>
+      <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;My first page&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hello, world!&lt;/h1&gt;
+    &lt;p&gt;This is my first web page.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+      <h2>The main parts</h2>
+      <ul>
+        <li><code>&lt;!DOCTYPE html&gt;</code> tells the browser this is a modern HTML page. It always comes first.</li>
+        <li><code>&lt;html&gt;</code> wraps the whole page. The <code>lang</code> attribute tells browsers and screen readers the language of the page.</li>
+        <li><code>&lt;head&gt;</code> holds information about the page. Visitors do not see it on the page.</li>
+        <li><code>&lt;body&gt;</code> holds everything visitors see: headings, text, images and links.</li>
+      </ul>
+      <h2>Inside the head</h2>
+      <ul>
+        <li><code>&lt;meta charset="UTF-8"&gt;</code> lets the page show letters from many languages correctly.</li>
+        <li><code>&lt;meta name="viewport" ...&gt;</code> makes the page fit well on phone screens.</li>
+        <li><code>&lt;title&gt;</code> is the text shown in the browser tab.</li>
+      </ul>
+      <h2>Inside the body</h2>
+      <p>Everything you want people to see goes inside <code>&lt;body&gt;</code>. In the next lessons you will add headings, paragraphs, links and images here.</p>
+      <h2>Indent your code</h2>
+      <p>When one element is inside another, move it two spaces to the right. Indentation does not change how the page looks, but it makes your code much easier to read.</p>
+      <h2>Quick recap</h2>
+      <ul>
+        <li>Every page starts with <code>&lt;!DOCTYPE html&gt;</code> and is wrapped in <code>&lt;html&gt;</code>.</li>
+        <li>The <code>head</code> holds information about the page, and the <code>body</code> holds what people see.</li>
+        <li>Indent nested elements so your code stays easy to read.</li>
+      </ul>
+
+      <div class="callout">
+        <h2>Try it yourself</h2>
+        <p>The editor opens with the full skeleton. Press Run, then change the heading text, or add a second paragraph inside the body. The title does not appear in the preview, because on a real page it shows in the browser tab.</p>
+        <a href="ide.html?lang=html&amp;start=skeleton" class="cta">Open the code editor</a>
+      </div>
+
+      <section class="challenge-box" id="challenge" data-challenge="html-2">
+        <span class="tag">Challenge</span>
+        <span class="challenge-done">&#10003; Completed</span>
+        <span class="challenge-worth">Worth <span data-points="html-2">10</span> points</span>
+        <h2>Build the skeleton</h2>
+        <p>Write a complete HTML page from scratch, with every part of the skeleton.</p>
+        <ul class="challenge-reqs">
+        <li>The page starts with a doctype</li>
+        <li>The html tag has a lang attribute</li>
+        <li>The head has a title with some text</li>
+        <li>The head has a meta charset tag</li>
+        <li>The body has an h1 heading with some text</li>
+        </ul>
+        <details>
+          <summary>Need a hint?</summary>
+          <p>Start with the doctype, then wrap everything in html. Put head first and body second. Put title and meta inside the head, and the heading inside the body.</p>
+        </details>
+        <a href="ide.html?lang=html&amp;challenge=html-2" class="cta">Start the challenge</a>
+      </section>
+    </div>
+
+    <nav class="lesson-nav" aria-label="Lesson navigation">
+      <a href="html-lesson-1.html" class="lesson-btn">&larr; Previous lesson</a>
+      <a href="html-lesson-3.html" class="lesson-btn">Next: Comments &rarr;</a>
+    </nav>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="progress.js"></script>
+
+</body>
+</html>

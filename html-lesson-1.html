@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="lang.js"></script>
+  <title>What is HTML? | junior code</title>
+  <link rel="stylesheet" href="junior.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="junior.html" class="logo">
+      <span class="logo-icon">&lt;/&gt;</span>
+      junior code
+    </a>
+    <span class="spacer"></span>
+    <a href="course-html.html" class="login">Back to course</a>
+  </header>
+
+  <main class="lesson-page" data-lesson="html-lesson-1">
+    <span class="tag">HTML basics &middot; Lesson 1 of <span data-lessons="html">15</span></span>
+    <h1>What is HTML?</h1>
+    <div class="lesson-meta">20 min</div>
+
+    <div class="lesson-body">
+      <p>HTML stands for HyperText Markup Language. It is the language that gives every web page its structure: the headings, the paragraphs, the links and the images you see on a page.</p>
+      <h2>HTML is a markup language</h2>
+      <p>HTML is not a programming language, because it does not make decisions or do calculations. Instead, it describes your content using tags, so the browser knows what each part is.</p>
+      <h2>Tags and elements</h2>
+      <p>A tag is a word inside angle brackets. Most elements have an opening tag, some content, and a closing tag with a slash:</p>
+      <pre><code>&lt;p&gt;Hello, I am learning HTML.&lt;/p&gt;</code></pre>
+      <ul>
+        <li><code>&lt;p&gt;</code> is the opening tag.</li>
+        <li>The text between the tags is the content.</li>
+        <li><code>&lt;/p&gt;</code> is the closing tag.</li>
+        <li>Together, all three make one element: a paragraph.</li>
+      </ul>
+      <h2>Different tags, different meanings</h2>
+      <p>The tag you choose tells the browser what kind of content it is. For example, a heading and a paragraph look different because they use different tags:</p>
+      <pre><code>&lt;h1&gt;This is a heading&lt;/h1&gt;
+&lt;p&gt;This is a paragraph.&lt;/p&gt;</code></pre>
+      <h2>Quick recap</h2>
+      <ul>
+        <li>HTML describes the structure of a web page.</li>
+        <li>Elements are made of tags, usually an opening tag and a closing tag.</li>
+        <li>Different tags tell the browser what kind of content you wrote.</li>
+      </ul>
+
+      <div class="callout">
+        <h2>Try it yourself</h2>
+        <p>Open the code editor, type <code>&lt;p&gt;Hello, I am learning HTML.&lt;/p&gt;</code> in the HTML tab, then press Run. Change the text and run it again to see the result.</p>
+        <a href="ide.html?lang=html" class="cta">Open the code editor</a>
+      </div>
+
+      <section class="challenge-box" id="challenge" data-challenge="html-1">
+        <span class="tag">Challenge</span>
+        <span class="challenge-done">&#10003; Completed</span>
+        <span class="challenge-worth">Worth <span data-points="html-1">10</span> points</span>
+        <h2>Introduce yourself</h2>
+        <p>Write a short page about yourself in the editor.</p>
+        <ul class="challenge-reqs">
+        <li>A heading (h1) with your name</li>
+        <li>A paragraph (p) about you, with at least 5 words</li>
+        </ul>
+        <details>
+          <summary>Need a hint?</summary>
+          <p>Use an h1 tag for your name and a p tag for the sentences about you. Do not forget the closing tags.</p>
+        </details>
+        <a href="ide.html?lang=html&amp;challenge=html-1" class="cta">Start the challenge</a>
+      </section>
+    </div>
+
+    <nav class="lesson-nav" aria-label="Lesson navigation">
+      <a href="course-html.html" class="lesson-btn">&larr; All lessons</a>
+      <a href="html-lesson-2.html" class="lesson-btn">Next: Page structure &rarr;</a>
+    </nav>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="progress.js"></script>
+
+</body>
+</html>
